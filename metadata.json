@@ -1,0 +1,6 @@
+{
+  "name": "툰픽 (TOON PICK)",
+  "description": "취향 기반 개인 맞춤형 네이버 웹툰 탐색·추천 및 작품 묵혀두기 서비스",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
